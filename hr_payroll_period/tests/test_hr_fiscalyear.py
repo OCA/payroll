@@ -349,6 +349,7 @@ class TestHrFiscalyear(common.TransactionCase):
 
     def test_cron_create_next_fiscal_year(self):
         # if we are in 2024, it should create the periods for 2025
+        self.env.company.payroll_fiscalyear_creation_months_before = 12
         current_year = datetime.now().year
         current_fiscal_year = self.fy_model.search(
             [
@@ -391,3 +392,30 @@ class TestHrFiscalyear(common.TransactionCase):
         self.assertEqual(
             first_period_next_year.date_end, datetime(current_year + 1, 1, 31).date()
         )
+
+    def test_cron_create_next_fiscal_year_biweekly(self):
+        self.env.company.payroll_fiscalyear_creation_months_before = 12
+        today = fields.Date.context_today(self.fy_model)
+        date_start = today - relativedelta(days=200)
+        current_fiscal_year = self.create_fiscal_year(
+            {
+                "schedule_pay": "bi-weekly",
+                "date_start": date_start,
+                "date_end": date_start + relativedelta(days=370),
+            }
+        )
+        current_fiscal_year.create_periods()
+        last_period = self.get_periods(current_fiscal_year)[-1]
+        self.assertLess(last_period.date_end, current_fiscal_year.date_end)
+        next_fiscal_year = self.fy_model.cron_create_next_fiscal_year()
+        periods = self.get_periods(next_fiscal_year)
+        self.assertEqual(
+            next_fiscal_year.date_start,
+            last_period.date_end + relativedelta(days=1),
+        )
+        self.assertEqual(periods[0].date_start, next_fiscal_year.date_start)
+        for previous, period in zip(periods, periods[1:]):
+            self.assertEqual(
+                period.date_start, previous.date_end + relativedelta(days=1)
+            )
+        self.assertEqual(self.fy_model.cron_create_next_fiscal_year(), next_fiscal_year)
