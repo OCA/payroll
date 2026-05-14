@@ -1,7 +1,3 @@
-.. image:: https://odoo-community.org/readme-banner-image
-   :target: https://odoo-community.org/get-involved?utm_source=readme
-   :alt: Odoo Community Association
-
 =======
 Payroll
 =======
@@ -17,7 +13,7 @@ Payroll
 .. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
     :target: https://odoo-community.org/page/development-status
     :alt: Beta
-.. |badge2| image:: https://img.shields.io/badge/license-LGPL--3-blue.png
+.. |badge2| image:: https://img.shields.io/badge/licence-LGPL--3-blue.png
     :target: http://www.gnu.org/licenses/lgpl-3.0-standalone.html
     :alt: License: LGPL-3
 .. |badge3| image:: https://img.shields.io/badge/github-OCA%2Fpayroll-lightgray.png?logo=github
@@ -41,10 +37,18 @@ like all other OCA modules.
 Default salary structure
 ------------------------
 
-A default salary structure speeds up contract creation. Set it on the
-company as the general default, and on an employee only when that
-specific employee needs a different one; left empty on the employee, the
-company default applies.
+A default salary structure speeds up contract creation. Set it on the company as the general default, and on an employee only when that specific employee needs a different one; left empty on the employee, the company default applies.
+=========================================================================================================================================================================================================================================
+
+Opening Values
+--------------
+
+Each contract exposes an **Opening Values** tab to carry over reference
+data when migrating from another payroll system: seniority date, opening
+date, opening paid leave base and opening paid leave days balance. These
+fields are created for use by each country's localization modules; in
+this module alone they are only informational and drive no computation.
+They become read-only once a payslip exists for the contract.
 
 **Table of contents**
 
