@@ -25,7 +25,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 12.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-10-08 23:24+0000\n"
-"PO-Revision-Date: 2026-11-25 15:47+0000\n"
+"PO-Revision-Date: 2026-11-28 17:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: Italian (https://www.transifex.com/odoo/teams/41243/it/)\n"
 "Language: it\n"
@@ -437,6 +437,9 @@ msgid ""
 "A batch groups the payslips of a period so they can be generated,\n"
 "                computed and closed together."
 msgstr ""
+"Un gruppo raggruppa le buste paga di un periodo in modo che possano essere "
+"generate,\n"
+"                calcolate e chiuse insieme."
 
 #. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.hr_contribution_register_action
@@ -458,6 +461,9 @@ msgid ""
 "                a period. Payslips are usually generated from a payslip "
 "batch."
 msgstr ""
+"Una busta paga applica le regole stipendio della struttura del dipendente a\n"
+"                un periodo. Le buste paga vengono solitamente generate da un "
+"gruppo buste paga."
 
 #. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.action_salary_rule_form
@@ -465,6 +471,9 @@ msgid ""
 "A salary rule computes one line of a payslip, either from a fixed\n"
 "                amount, a percentage or Python code."
 msgstr ""
+"Una regola stipendio calcola una riga di una busta paga, a partire da un "
+"importo\n"
+"                fisso, una percentuale o codice Python."
 
 #. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.hr_payroll_structure_action
@@ -472,6 +481,8 @@ msgid ""
 "A salary structure is the set of salary rules applied to the\n"
 "                contracts that refer to it."
 msgstr ""
+"Una struttura stipendio è l'insieme delle regole stipendio applicate ai\n"
+"                contratti che vi fanno riferimento."
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
@@ -938,22 +949,22 @@ msgstr "Indennità di viaggio per Marc Demo"
 #. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.hr_payslip_action
 msgid "Create a payslip"
-msgstr ""
+msgstr "Crea una busta paga"
 
 #. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.hr_payslip_run_action
 msgid "Create a payslip batch"
-msgstr ""
+msgstr "Crea un gruppo buste paga"
 
 #. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.action_salary_rule_form
 msgid "Create a salary rule"
-msgstr ""
+msgstr "Crea una regola stipendio"
 
 #. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.hr_payroll_structure_action
 msgid "Create a salary structure"
-msgstr ""
+msgstr "Crea una struttura stipendio"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_contribution_register__create_uid
@@ -1244,7 +1255,7 @@ msgstr "Modulo senza contenuto, impossibile stampare il rendiconto."
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "Future Activities"
-msgstr ""
+msgstr "Attività future"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
@@ -1500,7 +1511,7 @@ msgstr "Ultimo aggiornamento il"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "Late Activities"
-msgstr ""
+msgstr "Attività in ritardo"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_res_config_settings__leaves_positive
@@ -1580,7 +1591,7 @@ msgstr "Scadenza mia attività"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "My Payslips"
-msgstr ""
+msgstr "Le mie buste paga"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_contribution_register__name
@@ -1660,7 +1671,7 @@ msgstr "Numero di ore"
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__slip_count
 msgid "Number of Payslips"
-msgstr ""
+msgstr "Numero di buste paga"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__message_has_error_counter
@@ -1728,7 +1739,7 @@ msgstr "Padre"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_category_view_search
 msgid "Parent Category"
-msgstr ""
+msgstr "Categoria padre"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__parent_line_id
@@ -2317,7 +2328,7 @@ msgstr "Visualizza solo righe che appaiono nella busta paga"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 msgid "Start Date"
-msgstr ""
+msgstr "Data inizio"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
@@ -2447,7 +2458,7 @@ msgstr ""
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "Today Activities"
-msgstr ""
+msgstr "Attività di oggi"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__total
