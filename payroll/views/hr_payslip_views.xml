@@ -6,10 +6,23 @@
         <field name="arch" type="xml">
             <list decoration-muted="state == 'cancel'" multi_edit="1" sample="1">
                 <field name="number" readonly="1" decoration-bf="1" />
-                <field name="employee_id" readonly="1" />
+                <!-- force_save: payslips added via "Add a line" in a batch form are
+                     serialized with this list's field attributes, so readonly fields
+                     would be dropped on save (NOT NULL error on employee_id) -->
+                <field name="employee_id" readonly="1" force_save="1" />
                 <field name="name" />
-                <field name="date_from" optional="show" decoration-bf="1" />
-                <field name="date_to" optional="show" decoration-bf="1" />
+                <field
+                    name="date_from"
+                    optional="show"
+                    decoration-bf="1"
+                    force_save="1"
+                />
+                <field
+                    name="date_to"
+                    optional="show"
+                    decoration-bf="1"
+                    force_save="1"
+                />
                 <field name="activity_ids" widget="list_activity" optional="show" />
                 <field
                     name="state"
