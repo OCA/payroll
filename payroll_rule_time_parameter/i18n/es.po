@@ -17,31 +17,55 @@ msgstr ""
 "X-Generator: Weblate 4.17\n"
 
 #. module: payroll_rule_time_parameter
-#: model:ir.model.fields,field_description:payroll_rule_time_parameter.field_hr_payslip__display_name
-msgid "Display Name"
-msgstr "Mostrar Nombre"
-
-#. module: payroll_rule_time_parameter
-#: model:ir.model.fields,field_description:payroll_rule_time_parameter.field_hr_payslip__id
-msgid "ID"
-msgstr "ID"
-
-#. module: payroll_rule_time_parameter
-#: model:ir.model.fields,field_description:payroll_rule_time_parameter.field_hr_payslip____last_update
-msgid "Last Modified on"
-msgstr "Última Modificación el"
-
-#. module: payroll_rule_time_parameter
 #: model:ir.model,name:payroll_rule_time_parameter.model_hr_payslip
 msgid "Payslip"
 msgstr "Liquidación"
 
 #. module: payroll_rule_time_parameter
 #: model:ir.actions.act_window,name:payroll_rule_time_parameter.base_time_parameter_action
+#: model:ir.ui.menu,name:payroll_rule_time_parameter.menu_action_base_time_parameter
 msgid "Rule Parameters"
 msgstr "Parámetros de reglas"
 
 #. module: payroll_rule_time_parameter
-#: model:ir.ui.menu,name:payroll_rule_time_parameter.menu_action_base_time_parameter
-msgid "Time Parameters"
-msgstr "Parámetros de Tiempo"
+#. odoo-python
+#: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
+msgid "Rule parameters"
+msgstr ""
+
+#. module: payroll_rule_time_parameter
+#: model:ir.model,name:payroll_rule_time_parameter.model_hr_salary_rule
+msgid "Salary Rule"
+msgstr ""
+
+#. module: payroll_rule_time_parameter
+#. odoo-python
+#: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
+msgid "the start date of the version the value comes from"
+msgstr ""
+
+#. module: payroll_rule_time_parameter
+#. odoo-python
+#: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
+msgid "the value at another date"
+msgstr ""
+
+#. module: payroll_rule_time_parameter
+#. odoo-python
+#: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
+msgid ""
+"the value of the rule parameter with that code, at the start date of the "
+"payslip"
+msgstr ""
+
+#~ msgid "Display Name"
+#~ msgstr "Mostrar Nombre"
+
+#~ msgid "ID"
+#~ msgstr "ID"
+
+#~ msgid "Last Modified on"
+#~ msgstr "Última Modificación el"
+
+#~ msgid "Time Parameters"
+#~ msgstr "Parámetros de Tiempo"
