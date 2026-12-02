@@ -304,9 +304,16 @@ class HrPayslip(models.Model):
         for contract in contracts.filtered(
             lambda contract: contract.resource_calendar_id
         ):
-            day_from = datetime.combine(date_from, time.min)
-            day_to = datetime.combine(date_to, time.max)
-            day_contract_start = datetime.combine(contract.date_start, time.min)
+            # Naive datetimes would be read as UTC by the resource methods,
+            # shifting the period by the employee's UTC offset.
+            tz = timezone(
+                contract.employee_id.tz or contract.resource_calendar_id.tz or "UTC"
+            )
+            day_from = tz.localize(datetime.combine(date_from, time.min))
+            day_to = tz.localize(datetime.combine(date_to, time.max))
+            day_contract_start = tz.localize(
+                datetime.combine(contract.date_start, time.min)
+            )
             # Support for the hr_public_holidays module.
             contract = contract.with_context(
                 employee_id=self.employee_id.id, exclude_public_holidays=True
