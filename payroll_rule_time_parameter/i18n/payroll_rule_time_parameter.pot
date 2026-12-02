@@ -20,10 +20,37 @@ msgstr ""
 
 #. module: payroll_rule_time_parameter
 #: model:ir.actions.act_window,name:payroll_rule_time_parameter.base_time_parameter_action
+#: model:ir.ui.menu,name:payroll_rule_time_parameter.menu_action_base_time_parameter
 msgid "Rule Parameters"
 msgstr ""
 
 #. module: payroll_rule_time_parameter
-#: model:ir.ui.menu,name:payroll_rule_time_parameter.menu_action_base_time_parameter
-msgid "Time Parameters"
+#. odoo-python
+#: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
+msgid "Rule parameters"
+msgstr ""
+
+#. module: payroll_rule_time_parameter
+#: model:ir.model,name:payroll_rule_time_parameter.model_hr_salary_rule
+msgid "Salary Rule"
+msgstr ""
+
+#. module: payroll_rule_time_parameter
+#. odoo-python
+#: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
+msgid "the start date of the version the value comes from"
+msgstr ""
+
+#. module: payroll_rule_time_parameter
+#. odoo-python
+#: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
+msgid "the value at another date"
+msgstr ""
+
+#. module: payroll_rule_time_parameter
+#. odoo-python
+#: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
+msgid ""
+"the value of the rule parameter with that code, at the start date of the "
+"payslip"
 msgstr ""
