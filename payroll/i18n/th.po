@@ -92,127 +92,6 @@ msgid ""
 msgstr ""
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>\n"
-"                                            result = contract.wage\n"
-"                                            result_qty = "
-"worked_days.WORK100.number_of_days\n"
-"                                        </code>"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>\n"
-"                                            result = contract.wage\n"
-"                                            result_rate = 10.0\n"
-"                                        </code>"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>categories:</code> contains the sum of amount of all rules belonging "
-"to that category"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>contract:</code> contains current contract object data (hr.contract)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>current_contract:</code> contains values related/calculated for "
-"current contract"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>employee:</code> contains current employee object data (hr.employee)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>inputs:</code> contains the computed input data"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>payroll:</code> contains miscellaneous values related to payroll"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>payslip:</code> contains current payslip object data (hr.payslip)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>payslips:</code> contains payslips data (Payslips - Browsable Object)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>result = contract.wage * 0.10</code>"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result:</code> the returned value should be in this variable. It "
-"matches with \"amount\" column."
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result_name:</code> overrides the current name of the rule and allows "
-"to make dynamic names"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result_qty:</code> the quantity of units that will be multiplied to "
-"\"result\""
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>result_rate:</code> the rate that should be applied to \"result\""
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result_rules:</code> contains the values of previusly computed lines "
-"(qty, rate, amount, total)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>rules:</code> contains the rules code (previusly computed)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>tools:</code> contains tools and libraries which help with "
-"mathematical operations"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>worked_days:</code> contains the computed worked days data"
-msgstr ""
-
-#. module: payroll
 #: model:mail.template,body_html:payroll.mail_template_hr_payslip
 msgid ""
 "<div style=\"margin: 0px; padding: 0px;\">\n"
@@ -727,6 +606,12 @@ msgid "Compute Sheet"
 msgstr "คำนวนแผ่น"
 
 #. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "Compute variables"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__condition_select
 #: model:ir.model.fields,field_description:payroll.field_hr_salary_rule__condition_select
 msgid "Condition Based on"
@@ -1063,7 +948,8 @@ msgid "Eventual third party involved in the salary payment of the employees."
 msgstr ""
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "Examples"
 msgstr ""
 
@@ -1108,6 +994,12 @@ msgstr ""
 #. odoo-python
 #: code:addons/payroll/report/report_contribution_register.py:0
 msgid "Form content is missing, this report cannot be printed."
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__formula_help
+#: model:ir.model.fields,field_description:payroll.field_hr_salary_rule__formula_help
+msgid "Formula Help"
 msgstr ""
 
 #. module: payroll
@@ -1525,6 +1417,12 @@ msgstr ""
 #: model:ir.model.fields,help:payroll.field_hr_payslip__message_has_error_counter
 #: model:ir.model.fields,help:payroll.field_hr_payslip_run__message_has_error_counter
 msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "Objects and variables available in a formula"
 msgstr ""
 
 #. module: payroll
@@ -2183,15 +2081,6 @@ msgid "Structure"
 msgstr "โครงสร้าง"
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"The calculations should be performed using the objects and variables below.\n"
-"                                    Then, you have to use specific compute "
-"variables which will store the data\n"
-"                                    for salary rule computation."
-msgstr ""
-
-#. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_line__code
 #: model:ir.model.fields,help:payroll.field_hr_salary_rule__code
 msgid ""
@@ -2222,7 +2111,11 @@ msgstr "สัญญาว่าจ้างที่ใช้กับอิน
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
 msgid ""
 "The following objects and variables are available to you to use it in salary "
-"rules calculations."
+"rules calculations.\n"
+"                                    The calculations should be performed "
+"using them. Then, you have to use specific\n"
+"                                    compute variables which will store the "
+"data for salary rule computation."
 msgstr ""
 
 #. module: payroll
@@ -2323,6 +2216,13 @@ msgid "Weekly"
 msgstr "รายสองสัปดาห์"
 
 #. module: payroll
+#: model:ir.model.fields,help:payroll.field_hr_payslip_line__formula_help
+#: model:ir.model.fields,help:payroll.field_hr_salary_rule__formula_help
+msgid ""
+"What a salary rule formula may use, including what other modules add to it."
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "Worked Day"
 msgstr "วันที่ทำงาน"
@@ -2395,6 +2295,42 @@ msgid "You must set a contract to create a payslip line."
 msgstr ""
 
 #. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "current contract object data (hr.contract)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "current employee object data (hr.employee)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "current payslip object data (hr.payslip)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "miscellaneous values related to payroll"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "overrides the current name of the rule and allows to make dynamic names"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "payslips data (Payslips - Browsable Object)"
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "period"
 msgstr ""
@@ -2403,4 +2339,66 @@ msgstr ""
 #: model:ir.model.fields,help:payroll.field_hr_payslip_line__amount_percentage_base
 #: model:ir.model.fields,help:payroll.field_hr_salary_rule__amount_percentage_base
 msgid "result will be affected to a variable"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the computed input data"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the computed worked days data"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the quantity of units that will be multiplied to \"result\""
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the rate that should be applied to \"result\""
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid ""
+"the returned value should be in this variable. It matches with the "
+"\"amount\" column"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the rules code (previously computed)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the sum of amount of all rules belonging to that category"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the values of previously computed lines (qty, rate, amount, total)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "tools and libraries which help with mathematical operations"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "values related/calculated for the current contract"
 msgstr ""
