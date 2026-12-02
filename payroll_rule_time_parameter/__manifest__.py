@@ -13,6 +13,6 @@
     ],
     "license": "LGPL-3",
     "maintainers": ["appstogrow", "nimarosa"],
-    "version": "18.0.1.0.1",
+    "version": "18.0.1.0.2",
     "website": "https://github.com/OCA/payroll",
 }
