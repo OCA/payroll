@@ -345,21 +345,19 @@ class HrPayslip(models.Model):
         )
         for day, hours, leave in day_leave_intervals:
             holiday = leave[:1].holiday_id
+            # work_entry_type_id is not a field on every hr.leave.type (it's added by
+            # some localizations, e.g. l10n_rs_labor) -- getattr guards against it not
+            # existing at all, "or" guards against it existing but being unset/falsy.
+            work_entry_type = getattr(
+                holiday.holiday_status_id, "work_entry_type_id", False
+            )
             current_leave_struct = leaves.setdefault(
                 holiday.holiday_status_id,
                 {
                     "name": holiday.holiday_status_id.name
                     or self.env._("Global Leaves"),
-                    "sequence": getattr(
-                        getattr(holiday.holiday_status_id, "work_entry_type_id", None),
-                        "sequence",
-                        5,
-                    ),
-                    "code": getattr(
-                        getattr(holiday.holiday_status_id, "work_entry_type_id", None),
-                        "code",
-                        "GLOBAL",
-                    ),
+                    "sequence": (work_entry_type and work_entry_type.sequence) or 5,
+                    "code": (work_entry_type and work_entry_type.code) or "GLOBAL",
                     "number_of_days": 0.0,
                     "number_of_hours": 0.0,
                     "contract_id": contract.id,
