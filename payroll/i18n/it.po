@@ -25,7 +25,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 12.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-10-08 23:24+0000\n"
-"PO-Revision-Date: 2026-11-28 17:46+0000\n"
+"PO-Revision-Date: 2026-12-04 19:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: Italian (https://www.transifex.com/odoo/teams/41243/it/)\n"
 "Language: it\n"
@@ -703,7 +703,7 @@ msgstr "Calcola scheda"
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "Compute variables"
-msgstr ""
+msgstr "Variabili di calcolo"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__condition_select
@@ -1107,7 +1107,7 @@ msgstr "Modulo senza contenuto, impossibile stampare il rendiconto."
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__formula_help
 #: model:ir.model.fields,field_description:payroll.field_hr_salary_rule__formula_help
 msgid "Formula Help"
-msgstr ""
+msgstr "Aiuto formula"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
@@ -1552,7 +1552,7 @@ msgstr "Numero di messaggi con errore di consegna"
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "Objects and variables available in a formula"
-msgstr ""
+msgstr "Oggetti e variabili disponibili in una formula"
 
 #. module: payroll
 #: model:res.groups,name:payroll.group_payroll_user
@@ -2146,7 +2146,7 @@ msgstr "Semestrale"
 #. module: payroll
 #: model:ir.model.fields.selection,name:payroll.selection__hr_contract__schedule_pay__semi-monthly
 msgid "Semi-monthly"
-msgstr ""
+msgstr "Semimensile"
 
 #. module: payroll
 #: model:ir.actions.act_window,name:payroll.action_partner_mass_mail
@@ -2269,6 +2269,12 @@ msgid ""
 "                                    compute variables which will store the "
 "data for salary rule computation."
 msgstr ""
+"I seguenti oggetti e variabili sono disponibili per l'uso nei calcoli delle "
+"regole stipendio.\n"
+"                                    I calcoli devono essere eseguiti "
+"utilizzandoli. Quindi, è necessario utilizzare specifiche\n"
+"                                    variabili di calcolo che memorizzeranno "
+"i dati per il calcolo della regola stipendio."
 
 #. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_line__condition_range_max
@@ -2378,6 +2384,8 @@ msgstr "Settimanale"
 msgid ""
 "What a salary rule formula may use, including what other modules add to it."
 msgstr ""
+"Cosa può utilizzare una formula di una regola stipendio, incluso ciò che "
+"altri moduli vi aggiungono."
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
@@ -2462,37 +2470,38 @@ msgstr ""
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "current contract object data (hr.contract)"
-msgstr ""
+msgstr "dati dell'oggetto contratto corrente (hr.contract)"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "current employee object data (hr.employee)"
-msgstr ""
+msgstr "dati dell'oggetto dipendente corrente (hr.employee)"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "current payslip object data (hr.payslip)"
-msgstr ""
+msgstr "dati dell'oggetto busta paga corrente (hr.payslip)"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "miscellaneous values related to payroll"
-msgstr ""
+msgstr "valori vari relativi al libro paga"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "overrides the current name of the rule and allows to make dynamic names"
 msgstr ""
+"sovrascrive il nome corrente della regola e consente di creare nomi dinamici"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "payslips data (Payslips - Browsable Object)"
-msgstr ""
+msgstr "dati buste paga (Buste paga - Oggetto navigabile)"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
@@ -2509,25 +2518,25 @@ msgstr "il risultato sarà influenzato da una variabile"
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "the computed input data"
-msgstr ""
+msgstr "i dati degli apporti calcolati"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "the computed worked days data"
-msgstr ""
+msgstr "i dati dei giorni lavorati calcolati"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "the quantity of units that will be multiplied to \"result\""
-msgstr ""
+msgstr "la quantità di unità che verrà moltiplicata per \"result\""
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "the rate that should be applied to \"result\""
-msgstr ""
+msgstr "il tasso che deve essere applicato a \"result\""
 
 #. module: payroll
 #. odoo-python
@@ -2536,36 +2545,39 @@ msgid ""
 "the returned value should be in this variable. It matches with the "
 "\"amount\" column"
 msgstr ""
+"il valore restituito deve trovarsi in questa variabile. Corrisponde alla "
+"colonna \"importo\""
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "the rules code (previously computed)"
-msgstr ""
+msgstr "il codice delle regole (precedentemente calcolato)"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "the sum of amount of all rules belonging to that category"
 msgstr ""
+"la somma degli importi di tutte le regole appartenenti a quella categoria"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "the values of previously computed lines (qty, rate, amount, total)"
-msgstr ""
+msgstr "i valori delle righe calcolate in precedenza (qty, rate, amount, total)"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "tools and libraries which help with mathematical operations"
-msgstr ""
+msgstr "strumenti e librerie utili per le operazioni matematiche"
 
 #. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "values related/calculated for the current contract"
-msgstr ""
+msgstr "valori relativi/calcolati per il contratto corrente"
 
 #~ msgid ""
 #~ "<code>\n"
