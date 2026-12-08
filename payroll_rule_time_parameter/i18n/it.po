@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-09-16 09:46+0000\n"
+"PO-Revision-Date: 2026-12-08 11:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: payroll_rule_time_parameter
 #: model:ir.model,name:payroll_rule_time_parameter.model_hr_payslip
@@ -31,24 +31,24 @@ msgstr "Parametri regola"
 #. odoo-python
 #: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
 msgid "Rule parameters"
-msgstr ""
+msgstr "Parametri regola"
 
 #. module: payroll_rule_time_parameter
 #: model:ir.model,name:payroll_rule_time_parameter.model_hr_salary_rule
 msgid "Salary Rule"
-msgstr ""
+msgstr "Regola stipendio"
 
 #. module: payroll_rule_time_parameter
 #. odoo-python
 #: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
 msgid "the start date of the version the value comes from"
-msgstr ""
+msgstr "la data di inizio della versione da cui proviene il valore"
 
 #. module: payroll_rule_time_parameter
 #. odoo-python
 #: code:addons/payroll_rule_time_parameter/models/hr_salary_rule.py:0
 msgid "the value at another date"
-msgstr ""
+msgstr "il valore in un'altra data"
 
 #. module: payroll_rule_time_parameter
 #. odoo-python
@@ -57,6 +57,8 @@ msgid ""
 "the value of the rule parameter with that code, at the start date of the "
 "payslip"
 msgstr ""
+"il valore del parametro di regola con quel codice, alla data di inizio della "
+"busta paga"
 
 #~ msgid "Display Name"
 #~ msgstr "Nome visualizzato"
