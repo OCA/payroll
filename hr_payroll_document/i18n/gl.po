@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:47+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,10 +14,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_payroll_document
 #: model:mail.template,body_html:hr_payroll_document.payroll_employee_email_template
+#, fuzzy
 msgid ""
 "\n"
 "              <html>\n"
@@ -42,7 +43,7 @@ msgstr ""
 "style=\"padding:0px;margin:0px; height:auto; width:80px\" alt=\"{"
 "{object.company_id.name}}\"></td></tr><tr><td style=\"text-align:left\" "
 "valign=\"middle\"><h2 style=\"color:rgb(28, 130, 156)\"><font "
-"style=\"color:rgb(107, 175, 103);\">Nómina <t t-out=\"ctx.get('month')\" "
+"style=\"color:rgb(107, 175, 103);\">Nómina <t t-out=\"ctx.get('subject')\" "
 "contenteditable=\"false\" data-oe-t-inline=\"true\"/></font></h2></td></tr></"
 "tbody></table></td></tr><!-- CONTENT --><tr><td style=\"min-width:590px\" "
 "align=\"center\"><table style=\"min-width:590px;background-color:rgb(255, "
@@ -50,8 +51,8 @@ msgstr ""
 "cellpadding=\"0\" border=\"0\"><tbody><tr><td style=\"font-"
 "family:Arial,Helvetica,sans-serif;color:#555; font-size:14px\" "
 "valign=\"top\"><p> </p><p>Ola <t t-out=\"object.name\" "
-"contenteditable=\"false\" data-oe-t-inline=\"true\"/>,</p><br><p>Enviámosche "
-"a nómina do mes de <t t-out=\"ctx.get('subject')\" contenteditable=\"false\" "
+"contenteditable=\"false\" data-oe-t-inline=\"true\"/>,</p><br><p>Enviámoslle "
+"a nómina co asunto <t t-out=\"ctx.get('subject')\" contenteditable=\"false\" "
 "data-oe-t-inline=\"true\"/>.<br></p></td></tr><tr><td style=\"font-"
 "family:Arial,Helvetica,sans-serif;color:#555; font-size:14px\" "
 "valign=\"top\"><br></td></tr><tr><td style=\"font-"
@@ -101,14 +102,16 @@ msgstr "Creado o"
 #. module: hr_payroll_document
 #: model_terms:ir.ui.view,arch_db:hr_payroll_document.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr_payroll_document.view_employee_form
+#, fuzzy
 msgid "Disable encryption"
-msgstr ""
+msgstr "Desactivar o cifrado"
 
 #. module: hr_payroll_document
 #: model:ir.model.fields,field_description:hr_payroll_document.field_hr_employee__no_payroll_encryption
 #: model:ir.model.fields,field_description:hr_payroll_document.field_res_users__no_payroll_encryption
+#, fuzzy
 msgid "Disable payrolls encryption"
-msgstr ""
+msgstr "Desactivar o cifrado das nóminas"
 
 #. module: hr_payroll_document
 #: model:ir.model.fields,field_description:hr_payroll_document.field_ir_attachment_payroll_custom__display_name
@@ -139,8 +142,9 @@ msgstr "Introduza o título da nómina xa sexa o mes, semana, día  etc.."
 #. module: hr_payroll_document
 #: model:ir.model.fields,field_description:hr_payroll_document.field_ir_attachment_payroll_custom__id
 #: model:ir.model.fields,field_description:hr_payroll_document.field_payroll_management_wizard__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: hr_payroll_document
 #. odoo-python
@@ -158,10 +162,15 @@ msgstr "Identificación ID"
 #. module: hr_payroll_document
 #: model:ir.model.fields,help:hr_payroll_document.field_hr_employee__no_payroll_encryption
 #: model:ir.model.fields,help:hr_payroll_document.field_res_users__no_payroll_encryption
+#, fuzzy
 msgid ""
 "If this is disabled (default), the PDF payrolls are encrypted using the Identification No.\n"
 "Only future payrolls are affected by this change, existing payrolls will not change their encryption status."
 msgstr ""
+"Se isto está desactivado (predeterminado), as nóminas en PDF cífranse usando "
+"o número de identificación.\n"
+"Só as nóminas futuras se ven afectadas por este cambio; as nóminas "
+"existentes non cambiarán o seu estado de cifrado."
 
 #. module: hr_payroll_document
 #: model:ir.model.fields,field_description:hr_payroll_document.field_ir_attachment_payroll_custom____last_update
@@ -199,9 +208,9 @@ msgstr "Nómina"
 #. module: hr_payroll_document
 #. odoo-python
 #: code:addons/hr_payroll_document/wizard/payroll_management_wizard.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Payroll %(subject)s %(employee)s.pdf"
-msgstr ""
+msgstr "Nómina %(subject)s %(employee)s.pdf"
 
 #. module: hr_payroll_document
 #: model:mail.template,name:hr_payroll_document.payroll_employee_email_template
@@ -220,8 +229,9 @@ msgstr "Adxunto Nómina"
 
 #. module: hr_payroll_document
 #: model:mail.template,subject:hr_payroll_document.payroll_employee_email_template
+#, fuzzy
 msgid "Payroll {{ctx.get('subject')}}"
-msgstr "Nómina {{ctx.get('month')}}"
+msgstr "Nómina {{ctx.get('subject')}}"
 
 #. module: hr_payroll_document
 #: model:ir.model.fields,field_description:hr_payroll_document.field_payroll_management_wizard__payrolls
@@ -273,8 +283,9 @@ msgstr "O campo identificativo ID non é válido"
 
 #. module: hr_payroll_document
 #: model:ir.model,name:hr_payroll_document.model_res_users
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: hr_payroll_document
 #. odoo-python
