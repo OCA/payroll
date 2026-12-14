@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 11.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-10-08 23:24+0000\n"
-"PO-Revision-Date: 2026-05-23 04:25+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/odoo/teams/41243/gl/)\n"
 "Language: gl\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: payroll
 #: model:ir.actions.report,print_report_name:payroll.action_report_payslip
@@ -122,6 +122,7 @@ msgstr ""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
+#, fuzzy
 msgid ""
 "<code>\n"
 "                                            result = contract.wage\n"
@@ -130,9 +131,9 @@ msgid ""
 "                                        </code>"
 msgstr ""
 "<code>\n"
-"                                            resultado = contrato.salario\n"
-"                                            cantidade_resultado = "
-"días_traballados.TRABALLO100.número_de_días\n"
+"                                            result = contract.wage\n"
+"                                            result_qty = "
+"worked_days.WORK100.number_of_days\n"
 "                                        </code>"
 
 #. module: payroll
@@ -159,11 +160,12 @@ msgstr ""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
+#, fuzzy
 msgid ""
 "<code>contract:</code> contains current contract object data (hr.contract)"
 msgstr ""
-"<code>contrato:</code> contén os datos do obxecto contrato actual "
-"(hr.contrato)"
+"<code>contract:</code> contén os datos do obxecto do contrato actual "
+"(hr.contract)"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
@@ -222,35 +224,39 @@ msgstr ""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
+#, fuzzy
 msgid ""
 "<code>result_name:</code> overrides the current name of the rule and allows "
 "to make dynamic names"
 msgstr ""
-"<code>nome_resultado:</code> anula o nome actual da regra e permite facer "
+"<code>result_name:</code> substitúe o nome actual da regra e permite crear "
 "nomes dinámicos"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
+#, fuzzy
 msgid ""
 "<code>result_qty:</code> the quantity of units that will be multiplied to "
 "\"result\""
 msgstr ""
-"<code>cantidade_resultado:</code> a cantidade de unidades que se "
-"multiplicarán a \"resultado\""
+"<code>result_qty:</code> a cantidade de unidades que se multiplicará por "
+"\"result\""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
+#, fuzzy
 msgid "<code>result_rate:</code> the rate that should be applied to \"result\""
-msgstr "<code>taxa_resultado:</code> a taxa que debe aplicarse a \"resultado\""
+msgstr "<code>result_rate:</code> a taxa que se debe aplicar a \"result\""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
+#, fuzzy
 msgid ""
 "<code>result_rules:</code> contains the values of previusly computed lines "
 "(qty, rate, amount, total)"
 msgstr ""
-"<code>resultado_regras:</code> contén os valores das liñas calculadas "
-"anteriormente (cantidade, tarifa, importe, total)"
+"<code>result_rules:</code> contén os valores das liñas calculadas "
+"previamente (cantidade, taxa, importe, total)"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
@@ -306,6 +312,7 @@ msgstr ""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.view_hr_payslip_by_employees
+#, fuzzy
 msgid ""
 "<span colspan=\"2\" nolabel=\"1\">\n"
 "                            This wizard will generate payslips for all "
@@ -315,6 +322,13 @@ msgid ""
 "                            on Payslips Run.\n"
 "                        </span>"
 msgstr ""
+"<span colspan=\"2\" nolabel=\"1\">\n"
+"                            Este asistente xerará nóminas para todos os "
+"empregados seleccionados\n"
+"                            segundo as datas e a factura rectificativa\n"
+"                            indicadas\n"
+"                            no lote de nóminas.\n"
+"                        </span>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
@@ -403,8 +417,9 @@ msgstr "<strong>Nome Rexistrado:</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
+#, fuzzy
 msgid "<strong>Salary Structure</strong>"
-msgstr ""
+msgstr "<strong>Estrutura salarial</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_contributionregister
@@ -916,8 +931,9 @@ msgstr "Factura rectificativa"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
@@ -1360,14 +1376,15 @@ msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_input__amount
+#, fuzzy
 msgid ""
 "It is used in computation. For e.g. A rule for sales having 1% commission of "
 "basic salary for per product can defined in expression like result = "
 "inputs.SALEURO.amount * contract.wage*0.01."
 msgstr ""
 "Úsase no cálculo. Por exemplo, unha regra para vendas cun 1% de comisión do "
-"salario básico para cada produto pode ser definida cunha expresión como "
-"'result = inputs.SALEURO.amount  contract.wage0.01'."
+"salario base por cada produto pode definirse cunha expresión como 'result = "
+"inputs.SALEURO.amount * contract.wage*0.01'."
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_contribution_register____last_update
@@ -2049,9 +2066,9 @@ msgstr "Esixir código/categoría sobre normas, categorías e estruturas"
 #. module: payroll
 #: model:ir.model.fields,help:payroll.field_res_config_settings__require_code_and_category
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
+#, fuzzy
 msgid "Require rule.code, rule.category, category.code, structure.code"
-msgstr ""
-"Requirir regra.código, regra.categoría, categoría.código, estrutura.código"
+msgstr "Esixir rule.code, rule.category, category.code, structure.code"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__activity_user_id
@@ -2167,8 +2184,9 @@ msgstr "Buscar regra salarial"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_input_view_search
+#, fuzzy
 msgid "Search all"
-msgstr ""
+msgstr "Buscar todo"
 
 #. module: payroll
 #: model:ir.model.fields.selection,name:payroll.selection__hr_contract__schedule_pay__semi-annually
