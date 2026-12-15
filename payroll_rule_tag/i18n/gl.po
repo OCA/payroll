@@ -6,254 +6,318 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 20:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__salary_rules_count
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_list
+#, fuzzy
 msgid "# Rules"
-msgstr ""
+msgstr "Nº de regras"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__active
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_search
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_form
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__color
+#, fuzzy
 msgid "Color Index"
-msgstr ""
+msgstr "Índice de cores"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__company_id
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_search
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,help:payroll_rule_tag.field_hr_salary_rule_tag__company_id
+#, fuzzy
 msgid "Company to which this tag belongs"
-msgstr ""
+msgstr "Empresa á que pertence esta etiqueta"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.actions.act_window,help:payroll_rule_tag.action_hr_salary_rule_tag
+#, fuzzy
 msgid "Create a new salary rule tag"
-msgstr ""
+msgstr "Cree unha nova etiqueta de regra salarial"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,help:payroll_rule_tag.field_hr_salary_rule_tag__description
+#, fuzzy
 msgid ""
 "Describe the purpose of this tag and how it should be used in salary "
 "calculations."
 msgstr ""
+"Describa a finalidade desta etiqueta e como debe usarse nos cálculos "
+"salariais."
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_form
+#, fuzzy
 msgid ""
 "Describe the purpose of this tag and how it should be used in salary "
 "calculations..."
 msgstr ""
+"Describa a finalidade desta etiqueta e como debe usarse nos cálculos "
+"salariais..."
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__description
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_form
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,help:payroll_rule_tag.field_hr_salary_rule_tag__code
+#, fuzzy
 msgid ""
 "Identifier salary rules use to read the tag total (tags.CODE). Proposed from"
 " the name when empty: uppercase, with anything that is not a letter, a "
 "number or an underscore replaced by an underscore."
 msgstr ""
+"Identificador que usan as regras salariais para ler o total da etiqueta "
+"(tags.CODE). Cando está baleiro, propónse a partir do nome: en maiúsculas, "
+"substituíndo por un guión baixo todo o que non sexa unha letra, un número ou "
+"un guión baixo."
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,help:payroll_rule_tag.field_hr_salary_rule_tag__active
+#, fuzzy
 msgid ""
 "If unchecked, this tag will be hidden from most views without being deleted."
 msgstr ""
+"Se se desmarca, esta etiqueta ocultarase na maioría das vistas sen ser "
+"eliminada."
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,help:payroll_rule_tag.field_hr_salary_rule_tag__salary_rules_count
+#, fuzzy
 msgid "Number of salary rules using this tag"
-msgstr ""
+msgstr "Número de regras salariais que utilizan esta etiqueta"
 
 #. module: payroll_rule_tag
 #: model:ir.model,name:payroll_rule_tag.model_hr_payslip
+#, fuzzy
 msgid "Payslip"
-msgstr ""
+msgstr "Nómina"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_kanban
+#, fuzzy
 msgid "Rules"
-msgstr ""
+msgstr "Regras"
 
 #. module: payroll_rule_tag
 #: model:ir.model,name:payroll_rule_tag.model_hr_salary_rule
+#, fuzzy
 msgid "Salary Rule"
-msgstr ""
+msgstr "Regra salarial"
 
 #. module: payroll_rule_tag
 #: model:ir.model,name:payroll_rule_tag.model_hr_salary_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_form
+#, fuzzy
 msgid "Salary Rule Tag"
-msgstr ""
+msgstr "Etiqueta de regra salarial"
 
 #. module: payroll_rule_tag
 #: model:ir.actions.act_window,name:payroll_rule_tag.action_hr_salary_rule_tag
 #: model:ir.ui.menu,name:payroll_rule_tag.menu_hr_salary_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_list
+#, fuzzy
 msgid "Salary Rule Tags"
-msgstr ""
+msgstr "Etiquetas de regras salariais"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__salary_rules_ids
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_form
+#, fuzzy
 msgid "Salary Rules"
-msgstr ""
+msgstr "Regras salariais"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,help:payroll_rule_tag.field_hr_salary_rule_tag__salary_rules_ids
+#, fuzzy
 msgid "Salary rules that use this tag"
-msgstr ""
+msgstr "Regras salariais que utilizan esta etiqueta"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_search
+#, fuzzy
 msgid "Search Salary Rule Tags"
-msgstr ""
+msgstr "Buscar etiquetas de regras salariais"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.hr_salary_rule_view_form
+#, fuzzy
 msgid "Select tags..."
-msgstr ""
+msgstr "Seleccione etiquetas..."
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule_tag__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_search
+#, fuzzy
 msgid "Tag"
-msgstr ""
+msgstr "Etiqueta"
 
 #. module: payroll_rule_tag
 #. odoo-python
 #: code:addons/payroll_rule_tag/models/hr_salary_rule_tag.py:0
+#, fuzzy
 msgid ""
 "Tag '%(name)s' needs a code: salary rules read its total as tags.<CODE>."
 msgstr ""
+"A etiqueta '%(name)s' necesita un código: as regras salariais len o seu "
+"total como tags.<CODE>."
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_form
+#, fuzzy
 msgid "Tag Name"
-msgstr ""
+msgstr "Nome de etiqueta"
 
 #. module: payroll_rule_tag
 #. odoo-python
 #: code:addons/payroll_rule_tag/models/hr_salary_rule_tag.py:0
+#, fuzzy
 msgid ""
 "Tag code '%(code)s' must be a valid Python identifier. Please use only "
 "letters, numbers, and underscores, and don't start with a number."
 msgstr ""
+"O código da etiqueta '%(code)s' debe ser un identificador válido de Python. "
+"Utilice só letras, números e guións baixos, e non empece por un número."
 
 #. module: payroll_rule_tag
 #: model:ir.model.constraint,message:payroll_rule_tag.constraint_hr_salary_rule_tag_code_company_unique
+#, fuzzy
 msgid "Tag code must be unique per company!"
-msgstr ""
+msgstr "O código da etiqueta debe ser único por empresa!"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_payslip_line__tag_ids
 #: model:ir.model.fields,field_description:payroll_rule_tag.field_hr_salary_rule__tag_ids
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.hr_salary_rule_view_search
+#, fuzzy
 msgid "Tags"
-msgstr ""
+msgstr "Etiquetas"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.actions.act_window,help:payroll_rule_tag.action_hr_salary_rule_tag
+#, fuzzy
 msgid ""
 "Tags help you categorize salary rules for easier calculation and reporting.\n"
 "                You can use tags to group rules like \"Taxable Income\", \"Benefits\", or \"Deductions\"\n"
 "                and then reference these totals in other salary rule calculations."
 msgstr ""
+"As etiquetas axúdanlle a clasificar as regras salariais para facilitar o seu "
+"cálculo e os seus informes.\n"
+"                Pode utilizar etiquetas para agrupar regras como \"Ingresos "
+"impoñibles\", \"Beneficios\" ou \"Deduccións\"\n"
+"                e despois referenciar eses totais noutras regras salariais."
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,help:payroll_rule_tag.field_hr_payslip_line__tag_ids
 #: model:ir.model.fields,help:payroll_rule_tag.field_hr_salary_rule__tag_ids
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.hr_salary_rule_view_form
+#, fuzzy
 msgid "Tags to categorize this salary rule for reporting and calculations"
-msgstr ""
+msgstr "Etiquetas para clasificar esta regra salarial en informes e cálculos"
 
 #. module: payroll_rule_tag
 #: model:ir.model.fields,help:payroll_rule_tag.field_hr_salary_rule_tag__sequence
+#, fuzzy
 msgid "Used to order tags in views"
-msgstr ""
+msgstr "Utilízase para ordenar as etiquetas nas vistas"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_form
+#, fuzzy
 msgid "e.g. TAXABLE"
-msgstr ""
+msgstr "p. ex. IMPOÑIBLE"
 
 #. module: payroll_rule_tag
 #: model_terms:ir.ui.view,arch_db:payroll_rule_tag.view_hr_salary_rule_tag_form
+#, fuzzy
 msgid "e.g. Taxable Income"
-msgstr ""
+msgstr "p. ex. Ingresos impoñibles"
