@@ -6,169 +6,199 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 20:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: payroll_contract_advantages
 #: model_terms:ir.ui.view,arch_db:payroll_contract_advantages.hr_contract_advantage_template_view_form
+#, fuzzy
 msgid "Advantage Name"
-msgstr ""
+msgstr "Nome da vantaxe"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__advantage_template_id
+#, fuzzy
 msgid "Advantage Template"
-msgstr ""
+msgstr "Modelo de vantaxe"
 
 #. module: payroll_contract_advantages
 #. odoo-python
 #: code:addons/payroll_contract_advantages/models/hr_contract_advantage.py:0
+#, fuzzy
 msgid "Advantage amount can't be greater than upper bound limit."
-msgstr ""
+msgstr "O importe da vantaxe non pode ser maior ca o límite superior."
 
 #. module: payroll_contract_advantages
 #. odoo-python
 #: code:addons/payroll_contract_advantages/models/hr_contract_advantage.py:0
+#, fuzzy
 msgid "Advantage amount can't be less than lower bound limit."
-msgstr ""
+msgstr "O importe da vantaxe non pode ser menor ca o límite inferior."
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__amount
+#, fuzzy
 msgid "Amount"
-msgstr ""
+msgstr "Importe"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__advantage_template_code
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__contract_id
+#, fuzzy
 msgid "Contract"
-msgstr ""
+msgstr "Contrato"
 
 #. module: payroll_contract_advantages
 #: model:ir.actions.act_window,name:payroll_contract_advantages.hr_contract_advantage_template_action
 #: model:ir.ui.menu,name:payroll_contract_advantages.hr_contract_advantage_template_menu_action
+#, fuzzy
 msgid "Contract Advantage Templates"
-msgstr ""
+msgstr "Modelos de vantaxe de contrato"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract__advantages_ids
 #: model_terms:ir.ui.view,arch_db:payroll_contract_advantages.advantages_hr_contract_view_form
+#, fuzzy
 msgid "Contract Advantages"
-msgstr ""
+msgstr "Vantaxes de contrato"
 
 #. module: payroll_contract_advantages
 #. odoo-python
 #: code:addons/payroll_contract_advantages/models/hr_salary_rule.py:0
+#, fuzzy
 msgid "Contract advantages"
-msgstr ""
+msgstr "Vantaxes de contrato"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__create_uid
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__create_date
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__default_value
+#, fuzzy
 msgid "Default Value"
-msgstr ""
+msgstr "Valor predeterminado"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__display_name
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: payroll_contract_advantages
 #: model:ir.model,name:payroll_contract_advantages.model_hr_contract
+#, fuzzy
 msgid "Employee Contract"
-msgstr ""
+msgstr "Contrato de empregado"
 
 #. module: payroll_contract_advantages
 #: model:ir.model,name:payroll_contract_advantages.model_hr_contract_advantage_template
+#, fuzzy
 msgid "Employee's Advantage on Contract"
-msgstr ""
+msgstr "Vantaxe do empregado no contrato"
 
 #. module: payroll_contract_advantages
 #: model:ir.model,name:payroll_contract_advantages.model_hr_contract_advantage
+#, fuzzy
 msgid "Employee's Advantages on Contract"
-msgstr ""
+msgstr "Vantaxes do empregado no contrato"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__id
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__write_uid
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__write_date
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__advantage_lower_bound
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__lower_bound
+#, fuzzy
 msgid "Lower Bound"
-msgstr ""
+msgstr "Límite inferior"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,help:payroll_contract_advantages.field_hr_contract_advantage__advantage_lower_bound
 #: model:ir.model.fields,help:payroll_contract_advantages.field_hr_contract_advantage_template__lower_bound
+#, fuzzy
 msgid "Lower bound authorized by the employer for this advantage"
-msgstr ""
+msgstr "Límite inferior autorizado polo empregador para esta vantaxe"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: payroll_contract_advantages
 #: model:ir.model,name:payroll_contract_advantages.model_hr_payslip
+#, fuzzy
 msgid "Payslip"
-msgstr ""
+msgstr "Nómina"
 
 #. module: payroll_contract_advantages
 #: model:ir.model,name:payroll_contract_advantages.model_hr_salary_rule
+#, fuzzy
 msgid "Salary Rule"
-msgstr ""
+msgstr "Regra salarial"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage__advantage_upper_bound
 #: model:ir.model.fields,field_description:payroll_contract_advantages.field_hr_contract_advantage_template__upper_bound
+#, fuzzy
 msgid "Upper Bound"
-msgstr ""
+msgstr "Límite superior"
 
 #. module: payroll_contract_advantages
 #: model:ir.model.fields,help:payroll_contract_advantages.field_hr_contract_advantage__advantage_upper_bound
 #: model:ir.model.fields,help:payroll_contract_advantages.field_hr_contract_advantage_template__upper_bound
+#, fuzzy
 msgid "Upper bound authorized by the employer for this advantage"
-msgstr ""
+msgstr "Límite superior autorizado polo empregador para esta vantaxe"
 
 #. module: payroll_contract_advantages
 #. odoo-python
 #: code:addons/payroll_contract_advantages/models/hr_salary_rule.py:0
+#, fuzzy
 msgid ""
 "the amount of the advantage of the current contract whose template code is "
 "CODE"
-msgstr ""
+msgstr "o importe da vantaxe do contrato actual cuxo código de modelo é CODE"
