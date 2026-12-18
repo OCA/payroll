@@ -212,6 +212,14 @@ class TestPayslipFlow(TestPayslipBase):
             payslips[1].number, "The second payslip as been assigned a number"
         )
 
+    def test_compute_sheet_number_other_company(self):
+        company = self.env["res.company"].create({"name": "Second company"})
+        payslip = self.Payslip.with_company(company).create(
+            {"employee_id": self.richard_emp.id, "company_id": company.id}
+        )
+        payslip.with_company(company).compute_sheet()
+        self.assertTrue(payslip.number)
+
     def test_get_contracts_singleton(self):
         payslip = self.Payslip.create({"employee_id": self.sally.id})
         contracts = payslip._get_employee_contracts()
